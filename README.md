@@ -58,6 +58,33 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/KSC0219/pr-review-agent">PR Review Agent</a></h3>
+      <p>A multi-agent pull request reviewer for Java / Spring Boot repos. Three specialist <b>LangGraph</b> agents (bugs, security, missing tests) review a PR in parallel, a human approves, and findings are posted as inline comments. All GitHub access goes through a custom <b>MCP server</b>.</p>
+      <p>✅ Line guardrail drops hallucinated locations · 26-PR seeded-defect eval set · 21 tests</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+        <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" alt="LangGraph">
+        <img src="https://img.shields.io/badge/MCP-6E40C9?style=flat-square" alt="MCP">
+        <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API">
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/KSC0219/ai-quality-inspection">AI Quality Inspection</a></h3>
+      <p>Detects casting defects in photos of pump impellers with <b>PyTorch</b> and <b>TensorFlow/Keras</b>, explains each decision with <b>Grad-CAM</b>, and uses a parametric <b>CAD model</b> to generate synthetic training images. Deployed with a FastAPI service, Streamlit demo and TFLite edge model.</p>
+      <p>✅ <b>99.58%</b> accuracy on 715 real test photos · <b>98.46%</b> with CAD + only 10% real data</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/KSC0219/placement-prediction">Placement Prediction (ML)</a></h3>
       <p>Predicts student placement outcomes. It compares 5 models with cross-validation, loads data with SQL, and includes a command-line tool for predictions.</p>
       <p>✅ <b>76%</b> accuracy · <b>0.83</b> ROC-AUC</p>
